@@ -33,4 +33,6 @@
 - [x] Create five new professional social images emphasizing CELEREWEB graphite, violet and cyan (details, navigation, content hierarchy, tailored design, first impression); new Portuguese copy, no faces, all images/contact visually inspected, grouped in Files. AI-generated scenes and reception are illustrative, not the company's real premises.
 - [x] Create three more professional social images in CELEREWEB colors (digital channels, launch page, contact visibility), with new copy and no faces; all three images/text/contact inspected, 4:5, grouped in Files. AI-generated scenes/screens are illustrative.
 - [x] Create two new professional CELEREWEB social images (expertise as content, frequently asked questions) with new text, brand colors and no faces; both images/text/contact inspected, 4:5, grouped in Files. Scenes/screens are AI-generated illustrations.
+- [x] Create one more professional CELEREWEB image with new text and no faces; image and contact inspected, grouped in Files. AI-generated illustrative scene.
+- [x] Add Facebook and Instagram icons to the shared footer, with brand styling, smooth hover and secure new-tab links; desktop/mobile appearance and opening in new tabs verified, routing test passed.
 
